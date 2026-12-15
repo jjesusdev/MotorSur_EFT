@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.motorsur.controller.MainController">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+
+    <Label text="Taller Mecanico MotorSur" styleClass="titulo"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="txtBuscar" promptText="Buscar por patente, nombre o RUT..." HBox.hgrow="ALWAYS"/>
+        <ComboBox fx:id="cmbFiltroTipo" prefWidth="140"/>
+        <Button text="Nuevo" onAction="#abrirFormularioNuevo" styleClass="btn-primario"/>
+        <Button text="Editar" onAction="#abrirFormularioEditar"/>
+        <Button text="Eliminar" onAction="#eliminarSeleccionado" styleClass="btn-peligro"/>
+    </HBox>
+
+    <TableView fx:id="tablaVehiculos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colPatente" text="Patente" prefWidth="100"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="90"/>
+            <TableColumn fx:id="colMarcaModelo" text="Marca / Modelo" prefWidth="180"/>
+            <TableColumn fx:id="colPropietario" text="Propietario" prefWidth="200"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+            <TableColumn fx:id="colCosto" text="Costo Mantencion" prefWidth="170"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="lblResumen" text="Vehiculos: 0 | Total estimado: $0" styleClass="resumen"/>
+</VBox>
