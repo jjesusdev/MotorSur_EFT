@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.motorsur.controller.FormController">
+    <padding><Insets top="16" right="18" bottom="16" left="18"/></padding>
+
+    <Label text="Datos del Vehiculo" styleClass="subtitulo"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Tipo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="180"/>
+
+        <Label text="Patente:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtPatente" promptText="ABCD12 o BCD12" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Label text="Marca:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Modelo:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Label text="Anio:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAnio" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Kilometraje:" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtKilometraje" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+        <Label text="Estado:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" GridPane.rowIndex="3" GridPane.columnIndex="1" prefWidth="180"/>
+    </GridPane>
+
+    <Label text="Datos Especificos por Tipo" styleClass="subtitulo"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Puertas (Auto):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtPuertas" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Combustible:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cmbCombustible" GridPane.rowIndex="0" GridPane.columnIndex="3" prefWidth="150"/>
+
+        <Label text="Cilindrada (Moto):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCilindrada" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Uso:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cmbTipoUso" GridPane.rowIndex="1" GridPane.columnIndex="3" prefWidth="150"/>
+
+        <Label text="Carga ton (Camion):" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCapacidad" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Ejes:" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtEjes" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+    </GridPane>
+
+    <Label text="Propietario" styleClass="subtitulo"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="RUT:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRutProp" promptText="12345678-9" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Telefono (9 dig):" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtTelefonoProp" promptText="912345678" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+        <Label text="Nombre completo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombreProp" GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.columnSpan="3"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#cerrar"/>
+        <Button text="Guardar" onAction="#guardar" styleClass="btn-primario"/>
+    </HBox>
+</VBox>
